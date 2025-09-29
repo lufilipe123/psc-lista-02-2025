@@ -1,0 +1,99 @@
+import java.util.Scanner;
+
+public class lista2 {
+
+    public static void main(String[] args) {
+
+    Scanner scanner = new Scanner(System.in);
+
+
+        System.out.print("Digite um número: ");
+        String numero = scanner.nextLine();
+
+        System.out.println("O número informado foi " + numero + ".");
+
+
+
+
+        System.out.print("Digite o primeiro número: ");
+        double num1 = scanner.nextDouble();
+
+        System.out.print("Digite o segundo número: ");
+        double num2 = scanner.nextDouble();
+
+        double soma = num1 + num2;
+        double subtracao = num1 - num2;
+        double multiplicacao = num1 * num2;
+
+        System.out.println("\nResultados:");
+        System.out.println("Soma: " + soma);
+        System.out.println("Subtração: " + subtracao);
+        System.out.println("Multiplicação: " + multiplicacao);
+
+
+
+
+        System.out.print("Digite a primeira nota: ");
+
+        double nota1 = scanner.nextDouble();
+
+        System.out.print("Digite a segunda nota: ");
+
+        double nota2 = scanner.nextDouble();
+
+        System.out.print("Digite a terceira nota: ");
+
+        double nota3 = scanner.nextDouble();
+
+        System.out.print("Digite a quarta nota: ");
+
+        double nota4 = scanner.nextDouble();
+
+
+        double media = (nota1 + nota2 + nota3 + nota4) / 4;
+
+        System.out.printf("\nA média das notas é: %.2f\n", media);
+
+
+
+        System.out.print("Digite o preço do litro da gasolina: R$ ");
+        double precoLitro = scanner.nextDouble();
+
+        System.out.print("Digite quantos litros foram vendidos: ");
+        double litrosVendidos = scanner.nextDouble();
+
+        double totalPagar = precoLitro * litrosVendidos;
+
+        System.out.printf("\nO cliente deverá pagar: R$ %.2f\n", totalPagar);
+
+
+
+
+        System.out.print("digite o valor da viagem para alemanha " );
+
+        double alemanha = scanner.nextDouble();
+
+
+        System.out.print("digite o valor da viagem para portugal ");
+
+        double portugal = scanner.nextDouble();
+
+
+        System.out.print("digite o valor da viagem para italia ");
+
+        double italia = scanner.nextDouble();
+
+
+        System.out.print("digite quantas pessoas irao na viagem ");
+
+        int pessoas = scanner.nextInt();
+
+
+        double resultado = ((alemanha + portugal + italia) * pessoas);
+
+        System.out.print("o valor total necessario é " + resultado + '$');
+
+        scanner.close();
+    }
+
+}
